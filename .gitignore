@@ -1,0 +1,7 @@
+output/
+input/
+__pycache__/
+*.pyc
+.venv/
+.env
+.Rhistory
